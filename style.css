@@ -1,0 +1,457 @@
+/*
+  Celebrare Invitation Maker Stylesheet
+  Customized by Polam for originality and creative design
+*/
+.main-layout {
+  /* Main layout uses flexbox for horizontal arrangement of slider and sidebar */
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 40px;
+  width: 100vw;
+  min-height: 100vh;
+}
+
+/* Sidebar for invitation controls and customization */
+.sidebar {
+  min-width: 320px;
+  max-width: 340px;
+  background: linear-gradient(135deg, #101010 60%, #e0f7fa 100%); /* Custom dark-to-light gradient */
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(99,102,241,0.18);
+  padding: 32px 24px;
+  color: #6c3483;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 18px;
+  position: fixed;
+  right: 0;
+  top: 0;
+  height: 100vh;
+  z-index: 100;
+}
+/* Sidebar heading styling for creative look */
+.sidebar h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2rem;
+  margin-bottom: 18px;
+  color: #f8f5f5;
+  text-shadow: 0 2px 8px #fff6f9, 0 1px 8px #d7266044;
+  letter-spacing: 2px;
+  /* Custom heading for invitation controls */
+}
+.sidebar-controls input[type="text"],
+.sidebar-controls select,
+.sidebar-controls input[type="color"],
+.sidebar-controls input[type="number"] {
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  font-family: inherit;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.sidebar-controls input[type="color"] {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid #ccc;
+  box-shadow: none;
+}
+.sidebar-controls button {
+  background: #d72660;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(99,102,241,0.12);
+  transition: background 0.2s, color 0.2s;
+}
+.sidebar-controls button:hover {
+  background: #6c3483;
+  color: #fff;
+}
+.sidebar-tip {
+  font-size: 15px;
+  color: #000;
+  background: #fff6f9;
+  border-radius: 8px;
+  padding: 8px 16px;
+  box-shadow: 0 2px 8px #e0f7fa44;
+  margin-top: 12px;
+  text-align: center;
+}
+.swiper {
+  width: 360px;
+  height: 640px;
+  aspect-ratio: 9/16;
+  background: #fff;
+  box-shadow: 0 0 16px rgba(0,0,0,0.08);
+  border-radius: 24px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-left: 40px;
+.swiper-wrapper {
+  height: 100%;
+}
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  background: transparent;
+}
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 24px;
+}
+/* Wedding Greeting Animation */
+.wedding-greeting {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(135deg, #f8e1ec 60%, #e0f7fa 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: fadeGreetingBg 1.2s ease;
+}
+
+@keyframes fadeGreetingBg {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.greeting-content {
+  text-align: center;
+  animation: slideGreeting 1.2s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+@keyframes slideGreeting {
+  from { transform: translateY(60px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.greeting-title {
+  font-family: 'Pacifico', cursive;
+  font-size: 3.2rem;
+  color: #d72660;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 16px #fff6f9, 0 1px 8px #d7266044;
+  margin-bottom: 18px;
+}
+
+.greeting-subtext {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: #6c3483;
+  background: rgba(255,255,255,0.7);
+  border-radius: 12px;
+  padding: 12px 32px;
+  box-shadow: 0 2px 12px #e0f7fa44;
+  display: inline-block;
+}
+.swiper {
+  width: 400px;
+  height: 700px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 0 24px rgba(99,102,241,0.18);
+  background: #fff;
+}
+.swiper-wrapper {
+  height: 100%;
+}
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  background: transparent;
+}
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 18px;
+}
+/* Text Animations */
+.animate-fade {
+  animation: fadeIn 1s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-bounce {
+  animation: bounceIn 1s cubic-bezier(.68,-0.55,.27,1.55);
+}
+@keyframes bounceIn {
+  0% { transform: scale(0.3); opacity: 0; }
+  50% { transform: scale(1.05); opacity: 1; }
+  70% { transform: scale(0.9); }
+  100% { transform: scale(1); }
+}
+.animate-zoom {
+  animation: zoomIn 0.8s ease;
+}
+@keyframes zoomIn {
+  from { transform: scale(0.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.animate-slide {
+  animation: slideIn 0.8s ease;
+}
+@keyframes slideIn {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.invitation-layout {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 40px;
+  width: 100vw;
+  min-height: 100vh;
+}
+
+.invitation-canvas {
+  background: linear-gradient(135deg, #f8fafc 70%, #e0e7ff 100%);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(99,102,241,0.12);
+  padding: 24px;
+  position: relative;
+}
+
+.sidebar {
+  min-width: 320px;
+  max-width: 340px;
+  background: linear-gradient(135deg, #6366f1 60%, #a5b4fc 100%);
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(99,102,241,0.18);
+  padding: 32px 24px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 18px;
+  position: fixed;
+  right: 0;
+  top: 0;
+  height: 100vh;
+  z-index: 100;
+}
+
+.sidebar h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2rem;
+  margin-bottom: 18px;
+  color: #fff;
+  text-shadow: 0 2px 8px #4338ca44;
+  letter-spacing: 2px;
+}
+
+.sidebar-controls input[type="text"],
+.sidebar-controls select,
+.sidebar-controls input[type="color"] {
+  margin-bottom: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  font-family: inherit;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.sidebar-controls input[type="color"] {
+  width: 400px;
+  height: 700px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 0 24px rgba(99,102,241,0.18);
+  background: #fff;
+  margin-left: 60px;
+  background: #fff;
+  color: #6366f1;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(99,102,241,0.12);
+  transition: background 0.2s, color 0.2s;
+}
+.sidebar-controls button:hover {
+  background: #6366f1;
+  color: #fff;
+}
+
+
+.swiper {
+  width: 100%;
+  max-width: 400px;
+  height: 800px; /* 9:18 aspect ratio */
+  margin: 50px auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.swiper-slide {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.caption {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f0f0f0 60%, #e0e7ff 100%);
+}
+
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  border-radius: 10px;
+  max-width: 500px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 24px;
+  z-index: 20;
+}
+.controls-bottom {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+}
+.info {
+  font-size: 14px;
+  color: #6366f1;
+  margin-left: 10px;
+  font-weight: 500;
+}
+
+#textInput {
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 180px;
+}
+
+#fontSelect, #colorPicker {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+
+
+.swiper {
+  width: 100%;
+  max-width: 400px;
+  height: 800px;
+  margin: 30px auto;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 0 24px rgba(0,0,0,0.18);
+  background: #fff;
+}
+
+.swiper-slide {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.draggable-text {
+  position: absolute;
+  min-width: 80px;
+  min-height: 40px;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: #000;
+  font-size: 28px;
+  font-family: inherit;
+  font-weight: bold;
+  box-shadow: none;
+  cursor: move;
+  user-select: none;
+  transition: none;
+  z-index: 1000;
+}
+.draggable-text:focus {
+  outline: 2px solid #6366f1;
+  background: rgba(99,102,241,0.3);
+}
+
+/* Swiper navigation and pagination styling for creativity */
+.swiper-button-next, .swiper-button-prev {
+  color: #6366f1;
+  background: rgba(255,255,255,0.7);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+.swiper-pagination-bullet {
+  background: #6366f1;
+  opacity: 0.7;
+}
+.swiper-pagination-bullet-active {
+  background: #4338ca;
+  opacity: 1;
+}

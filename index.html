@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- html2canvas for download feature -->
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const downloadBtn = document.getElementById('downloadBtn');
+      if (downloadBtn) {
+        downloadBtn.addEventListener('click', function() {
+          const canvasArea = document.querySelector('.invitation-canvas');
+          html2canvas(canvasArea).then(function(canvas) {
+            const link = document.createElement('a');
+            link.download = 'invitation.png';
+            link.href = canvas.toDataURL('image/png');
+            link.click();
+          });
+        });
+      }
+    });
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Celebrare Slider</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Pacifico|Lobster|Bebas+Neue|Dancing+Script|Monoton|Oswald|Playfair+Display|Raleway|Merriweather|Shadows+Into+Light|Amatic+SC|Great+Vibes|Cinzel|Quicksand&display=swap" rel="stylesheet">
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+</head>
+<body>
+  <script>
+    window.addEventListener('DOMContentLoaded', function() {
+      setTimeout(function() {
+        var greeting = document.querySelector('.wedding-greeting');
+        if (greeting) greeting.style.display = 'none';
+      }, 3000);
+    });
+  </script>
+  <div class="main-layout">
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <img src="images/image1.jpeg" alt="Slide 1" />
+        </div>
+        <div class="swiper-slide">
+          <img src="images/image2.jpeg" alt="Slide 2" />
+        </div>
+        <div class="swiper-slide">
+          <img src="images/image3.jpeg" alt="Slide 3" />
+        </div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+    <aside class="sidebar">
+      <h2>Invitation Controls</h2>
+      <div class="sidebar-controls">
+  <input type="text" id="textInput" placeholder="Type your text here..." />
+        <select id="fontSelect">
+          <!-- Elegant Serifs -->
+          <option value="Playfair Display, serif">Playfair Display (Elegant Serif)</option>
+          <option value="Merriweather, serif">Merriweather (Elegant Serif)</option>
+          <option value="Cinzel, serif">Cinzel (Elegant Serif)</option>
+          <!-- Modern Sans-Serifs -->
+          <option value="Raleway, sans-serif">Raleway (Modern Sans-Serif)</option>
+          <option value="Oswald, sans-serif">Oswald (Modern Sans-Serif)</option>
+          <option value="Quicksand, sans-serif">Quicksand (Modern Sans-Serif)</option>
+          <!-- Artistic Scripts -->
+          <option value="Pacifico, cursive">Pacifico (Artistic Script)</option>
+          <option value="Lobster, cursive">Lobster (Artistic Script)</option>
+          <option value="Dancing Script, cursive">Dancing Script (Artistic Script)</option>
+          <option value="Great Vibes, cursive">Great Vibes (Artistic Script)</option>
+          <!-- Decorative Fonts -->
+          <option value="Monoton, cursive">Monoton (Decorative)</option>
+          <option value="Amatic SC, cursive">Amatic SC (Decorative)</option>
+        </select>
+        <input type="number" id="fontSizeInput" min="12" max="100" value="32" placeholder="Font size (px)" />
+        <input type="color" id="colorPicker" value="#d72660" />
+        <button id="addTextBtn">Add Text</button>
+      </div>
+      <p class="sidebar-tip">Click anywhere on the image to add your text!</p>
+    </aside>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+  </div>
+
